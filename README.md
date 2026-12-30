@@ -1,5 +1,5 @@
 > [!NOTE]
-> En cours de migration vers https://github.com/Parti-Equinoxe/eqx-tools
+> Migré vers https://github.com/Parti-Equinoxe/eqx-tools
 
 # Fonctionnalités
 
